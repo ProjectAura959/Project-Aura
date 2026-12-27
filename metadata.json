@@ -1,0 +1,6 @@
+{
+  "name": "Aura GPS",
+  "description": "Taktyczny globus GNSS 3D w czasie rzeczywistym z zapisem tras, nawigacją powrotną, miastami Polski 10k+, drogami OSM i eksportem GPX.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
